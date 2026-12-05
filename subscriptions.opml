@@ -2,7 +2,7 @@
 	<head>
 		<title>Columbus GovDelivery RSS Feeds</title>
 		<dateCreated>24 Oct 2022</dateCreated>
-		<dateModified>14 Nov 2026</dateModified>
+		<dateModified>05 Dec 2026</dateModified>
 		<ownerName>Ben Keith</ownerName>
 		<docs>http://opml.org/spec2.opml</docs>
 		<docs>https://github.com/benlk/columbus-govdelivery-rss/</docs>
@@ -433,6 +433,7 @@
 <outline text="DoT - Web Editors - Recent Updates" type="rss" title="DoT - Web Editors - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_672/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_672"/>
 <outline text="DoT - Title II / ADA Accessibility - Recent Updates" type="rss" title="DoT - Title II / ADA Accessibility - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_673/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_673"/>
 <outline text="R &amp; P - Beatty Opening - Recent Updates" type="rss" title="R &amp; P - Beatty Opening - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_674/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_674"/>
+<outline text="R &amp; P - 2026 Fall Soccer - Recent Updates" type="rss" title="R &amp; P - 2026 Fall Soccer - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_675/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_675"/>
 <outline text="R&amp;P - Cultural Arts Center Programming Updates - Recent Updates" type="rss" title="R&amp;P - Cultural Arts Center Programming Updates - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_70/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_70"/>
 <outline text="CSC - City Employment News - Recent Updates" type="rss" title="CSC - City Employment News - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_71/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_71"/>
 <outline text="GRN – GreenSpot Business - Recent Updates" type="rss" title="GRN – GreenSpot Business - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_72/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_72"/>
