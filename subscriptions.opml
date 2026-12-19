@@ -2,7 +2,7 @@
 	<head>
 		<title>Columbus GovDelivery RSS Feeds</title>
 		<dateCreated>24 Oct 2022</dateCreated>
-		<dateModified>05 Dec 2026</dateModified>
+		<dateModified>19 Dec 2026</dateModified>
 		<ownerName>Ben Keith</ownerName>
 		<docs>http://opml.org/spec2.opml</docs>
 		<docs>https://github.com/benlk/columbus-govdelivery-rss/</docs>
@@ -434,6 +434,8 @@
 <outline text="DoT - Title II / ADA Accessibility - Recent Updates" type="rss" title="DoT - Title II / ADA Accessibility - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_673/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_673"/>
 <outline text="R &amp; P - Beatty Opening - Recent Updates" type="rss" title="R &amp; P - Beatty Opening - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_674/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_674"/>
 <outline text="R &amp; P - 2026 Fall Soccer - Recent Updates" type="rss" title="R &amp; P - 2026 Fall Soccer - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_675/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_675"/>
+<outline text="Division of Housing Stability: Resilient Housing Initiative Clients - Recent Updates" type="rss" title="Division of Housing Stability: Resilient Housing Initiative Clients - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_676/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_676"/>
+<outline text="DPU - Unknown Service Line Notices 2026 - Recent Updates" type="rss" title="DPU - Unknown Service Line Notices 2026 - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_678/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_678"/>
 <outline text="R&amp;P - Cultural Arts Center Programming Updates - Recent Updates" type="rss" title="R&amp;P - Cultural Arts Center Programming Updates - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_70/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_70"/>
 <outline text="CSC - City Employment News - Recent Updates" type="rss" title="CSC - City Employment News - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_71/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_71"/>
 <outline text="GRN – GreenSpot Business - Recent Updates" type="rss" title="GRN – GreenSpot Business - Recent Updates" xmlUrl="https://public.govdelivery.com/topics/OHCCC_72/feed.rss" htmlUrl="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?qsp=OHCCC_72"/>
